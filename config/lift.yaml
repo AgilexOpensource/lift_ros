@@ -36,6 +36,6 @@ torso:
       node_id: 2
       protocol: rb200
       polarity: 1.0
-      lower_limit: -1.55225
-      upper_limit: 1.55225
+      lower_limit: -1.3089969389957472
+      upper_limit: 1.3089969389957472
       torque_b: 50.0
